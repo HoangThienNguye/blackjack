@@ -1,0 +1,9 @@
+# Install torch first, CPU-only (the normal torch for ARM pulls in gigabytes
+# of NVIDIA/CUDA packages the Pi cannot use):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# and then this file:
+#   pip install -r requirements-pi.txt
+opencv-python
+numpy
+ultralytics
+ncnn
